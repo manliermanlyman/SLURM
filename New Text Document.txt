@@ -1,0 +1,12 @@
+#!/bin/bash
+
+cd $SLURM_SUBMIT_DIR
+
+./plink \
+  --bfile genotype/discover_40k \
+  --read-genome discover_40k.genome \
+  --cluster \
+  --mds-plot 10 \
+  --threads 8 \
+  --memory 120000 \
+  --out discover_40k_mds
